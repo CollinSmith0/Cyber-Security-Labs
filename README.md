@@ -1,12 +1,18 @@
 # 🛡️ Cyber-Security-Labs
 
-This repository contains my hands-on cybersecurity projects focused on Azure logging, KQL (Kusto Query Language), log analysis, and vulnerability scans/management in a live environment. I also document my hands-on cybersecurity training using platforms such as Hack The Box and HackSmarter. It demonstrates my methodology for reconnaissance, enumeration, exploitation, privilege escalation, and post-exploitation while exploring a variety of attack techniques and documenting the lessons learned from each lab in an ethical, controlled environment.
+This repository contains my hands-on cybersecurity projects focused on Identity and Access Management (IAM), Azure logging, KQL (Kusto Query Language), log analysis, and vulnerability scans/management in a live environment. My IAM work covers identity lifecycle management (onboarding, transfers, and terminations), access governance, and audit documentation using Microsoft Entra ID, Active Directory, and PowerShell. I also document my hands-on cybersecurity training using platforms such as Hack The Box and HackSmarter. It demonstrates my methodology for reconnaissance, enumeration, exploitation, privilege escalation, and post-exploitation while exploring a variety of attack techniques and documenting the lessons learned from each lab in an ethical, controlled environment.
 
 ---
 
 # Projects
 
 # 🔵 BLUE TEAM
+
+## 🔐 IDENTITY & ACCESS MANAGEMENT
+
+This section documents my hands-on IAM work, simulating the day-to-day responsibilities of an IAM analyst. It covers the identity lifecycle (onboarding, transfers, and terminations), access request and approval workflows, least privilege, access reviews, and audit evidence. Projects use a mix of cloud and on-premises identity platforms, with automation added to demonstrate a path from IAM analyst
+
+🔗 [Identity & Access Management](https://github.com/CollinSmith0/IAM)
 
 ## 🔍 Azure Logs, KQL, and Threat Hunting using Microsoft Defender
 
