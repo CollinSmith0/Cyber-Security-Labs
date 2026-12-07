@@ -12,7 +12,7 @@ This repository contains my hands-on cybersecurity projects focused on Identity 
 
 This section documents my hands-on IAM work, simulating the day-to-day responsibilities of an IAM analyst. It covers the identity lifecycle (onboarding, transfers, and terminations), access request and approval workflows, least privilege, access reviews, and audit evidence. Projects use a mix of cloud and on-premises identity platforms, with automation added to demonstrate a path from IAM analyst
 
-🔗 [Identity & Access Management](https://github.com/CollinSmith0/IAM)
+🔗 [Identity & Access Management](./IAM/)
 
 ## 🔍 Azure Logs, KQL, and Threat Hunting using Microsoft Defender
 
