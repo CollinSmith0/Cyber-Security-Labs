@@ -1,0 +1,6 @@
+# Raw outputs can contain your tenant ID, domain and object IDs.
+# Keep them local; copy sanitized versions into evidence/ before committing.
+logs/
+evidence/raw/
+*.local.*
+*.log
